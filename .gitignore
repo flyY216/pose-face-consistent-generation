@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+outputs/
+models/
+third_party/
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors

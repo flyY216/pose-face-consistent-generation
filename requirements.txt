@@ -1,0 +1,12 @@
+diffusers
+gradio
+insightface
+numpy
+omegaconf
+onnxruntime-gpu
+opencv-python
+Pillow
+safetensors
+torch
+transformers
+xformers
